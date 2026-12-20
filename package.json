@@ -1,1 +1,89 @@
-ewogICJuYW1lIjogImRzaC1ob2xkLXRvLXRhbGsiLAogICJ2ZXJzaW9uIjogIjAuMS40IiwKICAiZGVzY3JpcHRpb24iOiAiSG9sZC10by10YWxrIHZvaWNlIGlucHV0IGZvciB0aGUgRGVlcFNlZWsgSGFybmVzcyBXZWIgY29tcG9zZXI6IGhvbGQgdGhlIG1vdXNlIG9uIHRoZSBpbnB1dCBib3gsIHNwZWFrLCBzZWUgdGhlIHJ1bm5pbmcgdHJhbnNjcmlwdCBmbG9hdCBhYm92ZSBpdCwgcmVsZWFzZSB0byBpbnNlcnQgdGhlIHRleHQgaW50byB0aGUgZHJhZnQuIFJlY29nbml0aW9uIHJ1bnMgbG9jYWxseSAoU2Vuc2VWb2ljZSB2aWEgc2hlcnBhLW9ubngpIOKAlCBubyBBUEkga2V5LCBvZmZsaW5lLCBhdWRpbyBuZXZlciBsZWF2ZXMgdGhlIG1hY2hpbmUuIOW+ruS/oeeUteiEkeeJiOWQjOasvumVv+aMieivremfs+i+k+WFpTrlnKjovpPlhaXmoYbkuIrmjInkvY/pvKDmoIfor7Tor50s5rWu5bGC6YeM6L656K+06L655Ye65a2XLOadvuaJi+aKiuaWh+Wtl+WGmei/m+i+k+WFpeahhizkuIrmu5Hlj5bmtog76K+G5Yir5Zyo5pys5py66LeRLOWFjeWvhumSpeOAgeemu+e6v+OAgemfs+mikeS4jeWHuuacrOacuuOAgiIsCiAgInR5cGUiOiAibW9kdWxlIiwKICAibWFpbiI6ICJsaWIvaW5kZXguanMiLAogICJpY29uIjogIi4vaWNvbi5zdmciLAogICJleHBvcnRzIjogewogICAgIi4iOiAiLi9saWIvaW5kZXguanMiLAogICAgIi4vY2xpZW50IjogIi4vbGliL2NsaWVudC5qcyIsCiAgICAiLi9wYWNrYWdlLmpzb24iOiAiLi9wYWNrYWdlLmpzb24iCiAgfSwKICAiZmlsZXMiOiBbCiAgICAibGliLyIsCiAgICAiY29yZGlzLnBhdGNoLnltbCIsCiAgICAiaWNvbi5zdmciLAogICAgIkxJQ0VOU0UiLAogICAgIlJFQURNRS5tZCIsCiAgICAiLmdpdGlnbm9yZSIsCiAgICAiLmdpdGF0dHJpYnV0ZXMiCiAgXSwKICAiZHNoIjogewogICAgImJ1bmRsZSI6IHsKICAgICAgInBhdGNoIjogIi4vY29yZGlzLnBhdGNoLnltbCIKICAgIH0sCiAgICAiY2xpZW50IjogewogICAgICAicGxhdGZvcm0iOiAid2ViIiwKICAgICAgImluamVjdCI6IFsKICAgICAgICAiQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktY29udmVyc2F0aW9uIgogICAgICBdCiAgICB9CiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgInNoZXJwYS1vbm54LW5vZGUiOiAiXjEuMTMuOCIKICB9LAogICJvcHRpb25hbERlcGVuZGVuY2llcyI6IHsKICAgICJzaGVycGEtb25ueCI6ICJeMS4xMy44IgogIH0sCiAgInBlZXJEZXBlbmRlbmNpZXMiOiB7CiAgICAiQGRlZXBzZWVrLWFpL3NjaGVtYXN0ZXJ5IjogIj49My4xOC4wIDw0LjAuMCIKICB9LAogICJwZWVyRGVwZW5kZW5jaWVzTWV0YSI6IHsKICAgICJAZGVlcHNlZWstYWkvc2NoZW1hc3RlcnkiOiB7CiAgICAgICJvcHRpb25hbCI6IHRydWUKICAgIH0KICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQGRlZXBzZWVrLWFpL3NjaGVtYXN0ZXJ5IjogIl4zLjE4LjEiCiAgfSwKICAiZW5naW5lcyI6IHsKICAgICJub2RlIjogIl4yMi4wLjAgfHwgPj0yNCIKICB9LAogICJzY3JpcHRzIjogewogICAgImNoZWNrIjogIm5vZGUgLS1jaGVjayBsaWIvaW5kZXguanMgJiYgbm9kZSAtLWNoZWNrIGxpYi9jbG91ZC1wcm92aWRlci5qcyAmJiBub2RlIC0tY2hlY2sgbGliL2NsaWVudC5qcyAmJiBub2RlIC0tY2hlY2sgbGliL21vZGVsLWNhY2hlLmpzICYmIG5vZGUgLS1jaGVjayBsaWIvYXNyLXdvcmtlci5tanMiLAogICAgInRlc3QiOiAibnBtIHJ1biBjaGVjayIKICB9LAogICJrZXl3b3JkcyI6IFsKICAgICJkZWVwc2Vlay1oYXJuZXNzIiwKICAgICJkc2giLAogICAgImRzaC1wbHVnaW4iLAogICAgInBsdWdpbiIsCiAgICAidm9pY2UiLAogICAgInZvaWNlLWlucHV0IiwKICAgICJzcGVlY2gtdG8tdGV4dCIsCiAgICAiYXNyIiwKICAgICJzZW5zZXZvaWNlIiwKICAgICJzaGVycGEtb25ueCIsCiAgICAicHVzaC10by10YWxrIiwKICAgICJob2xkLXRvLXRhbGsiLAogICAgIndlY2hhdCIsCiAgICAiZGljdGF0aW9uIgogIF0sCiAgImF1dGhvciI6ICJ3YW5nemhhbmNoYW84ODMiLAogICJsaWNlbnNlIjogIk1JVCIsCiAgImNvbnRyaWJ1dG9ycyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAid2FuZ3poYW5jaGFvODgzIiwKICAgICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vd2FuZ3poYW5jaGFvODgzL2RzaC1ob2xkLXRvLXRhbGsiCiAgICB9CiAgXSwKICAicmVwb3NpdG9yeSI6IHsKICAgICJ0eXBlIjogImdpdCIsCiAgICAidXJsIjogImdpdCtodHRwczovL2dpdGh1Yi5jb20vR291ZGFuMzcvZHNoLWhvbGQtdG8tdGFsay5naXQiCiAgfSwKICAiaG9tZXBhZ2UiOiAiaHR0cHM6Ly9naXRodWIuY29tL0dvdWRhbjM3L2RzaC1ob2xkLXRvLXRhbGsiLAogICJidWdzIjogewogICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vR291ZGFuMzcvZHNoLWhvbGQtdG8tdGFsay9pc3N1ZXMiCiAgfQp9Cg==
+{
+  "name": "dsh-hold-to-talk",
+  "version": "0.1.4",
+  "description": "Hold-to-talk voice input for the DeepSeek Harness Web composer: hold the mouse on the input box, speak, see the running transcript float above it, release to insert the text into the draft. Recognition runs locally (SenseVoice via sherpa-onnx) — no API key, offline, audio never leaves the machine. 微信电脑版同款长按语音输入:在输入框上按住鼠标说话,浮层里边说边出字,松手把文字写进输入框,上滑取消;识别在本机跑,免密钥、离线、音频不出本机。",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    ".gitignore",
+    ".gitattributes"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "sherpa-onnx-node": "^1.13.8"
+  },
+  "optionalDependencies": {
+    "sherpa-onnx": "^1.13.8"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "engines": {
+    "node": "^22.0.0 || >=24"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/cloud-provider.js && node --check lib/client.js && node --check lib/model-cache.js && node --check lib/asr-worker.mjs",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "voice",
+    "voice-input",
+    "speech-to-text",
+    "asr",
+    "sensevoice",
+    "sherpa-onnx",
+    "push-to-talk",
+    "hold-to-talk",
+    "wechat",
+    "dictation"
+  ],
+  "author": "wangzhanchao883",
+  "license": "MIT",
+  "contributors": [
+    {
+      "name": "wangzhanchao883",
+      "url": "https://github.com/wangzhanchao883/dsh-hold-to-talk"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Goudan37/dsh-hold-to-talk.git"
+  },
+  "homepage": "https://github.com/Goudan37/dsh-hold-to-talk",
+  "bugs": {
+    "url": "https://github.com/Goudan37/dsh-hold-to-talk/issues"
+  }
+}
